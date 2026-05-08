@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تأجير سيارات - أحمد الجامودي</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f6fa;
+}
+
+.header {
+    background: linear-gradient(135deg, #1a2a6c, #3a4db3);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+    padding: 15px;
+}
+
+/* Options */
+.option {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    border: 1px solid #eee;
+}
+
+.option h3 {
+    margin-bottom: 10px;
+    color: #1a2a6c;
+}
+
+.option p {
+    color: #666;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* Button */
+.btn {
+    display: block;
+    background: #25D366;
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #128C7E;
+}
+
+/* Floating WhatsApp */
+.float {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+    font-size: 24px;
+    z-index: 100;
+}
+
+.highlight {
+    color: #f2a900;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>🚗 خدمات النقل والتأجير</h1>
+    <p>تغطية شاملة في <span class="highlight">نزوى</span> وخاصة <span class="highlight">الجبل الأخضر</span></p>
+    <p>مع السائق أحمد الجامودي</p>
+</div>
+
+<div class="container">
+
+    <!-- الخيار الخاص بالجبل الأخضر -->
+    <div class="option" style="border: 2px solid #3a4db3;">
+        <h3>🏔️ رحلات الجبل الأخضر</h3>
+        <p>خدمة توصيل وجولات سياحية متخصصة في الجبل الأخضر بسيارات مجهزة للطرق الجبلية.</p>
+        <a href="https://wa.me/96895955846?text=أرغب%20في%20حجز%20رحلة%20إلى%20الجبل%20الأخضر" class="btn">
+            احجز رحلة الجبل الأخضر
+        </a>
+    </div>
+
+    <!-- الخيار 1 -->
+    <div class="option">
+        <h3>🚗 مشاوير داخل ولاية نزوى</h3>
+        <p>توصيل يومي ومشاوير خاصة داخل حدود الولاية والمناطق المجاورة.</p>
+        <a href="https://wa.me/96895955846?text=أرغب%20في%20تأجير%20سيارة%20لمشوار%20داخل%20نزوى" class="btn">
+            استفسار عن مشوار
+        </a>
+    </div>
+
+    <!-- الخيار 2 -->
+    <div class="option">
+        <h3>⏱️ تأجير بنظام اليوم الكامل</h3>
+        <p>سيارة مع سائق مرافقة لك لتلبية كافة احتياجاتك التنقلية.</p>
+        <a href="https://wa.me/96895955846?text=أرغب%20في%20تأجير%20سيارة%20يوم%20كامل" class="btn">
+            حجز يوم كامل
+        </a>
+    </div>
+
+</div>
+
+<a href="https://wa.me/96895955846" class="float">💬</a>
+
+</body>
+</html>
